@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 가격 인상 협의 현황표</title>
+<meta name="claude:search" content="유럽 거래처 7곳의 2027년 가격 인상 협의 진행 상황을 한 장에 모은 현황표. 업체별 인상률, 견적서, 메일 초안·발송 단계, 바이어 반응과 남은 결정 사항을 단계 막대와 표로 보여 줌. 흰 바탕에 짙은 남색과 붉은 강조색을 쓴 업무 보고형 페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#5b6270,#9aa1ad);--line:light-dark(#e3e6eb,#262b35);--blue:light-dark(#0b4f8a,#6fa8dc);--red:light-dark(#c1121f,#ff6b74);--band:light-dark(#0b4f8a,#0a2a4a);--soft:light-dark(#f3f6fa,#161b23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.scroll{overflow-x:auto}
+header{background:var(--band);color:#fff;padding:28px 16px 24px}
+.w{max-width:1240px;margin:0 auto;padding:0 16px}
+header .w{padding:0}
+h1{font-size:clamp(26px,4vw,42px);line-height:1.1;margin:0 0 8px;font-weight:700}
+header p{margin:0;opacity:.85;font-size:15px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0 0}
+.kpi div{background:rgba(255,255,255,.1);padding:12px 14px;border-radius:6px}
+.kpi b{display:block;font-size:30px;line-height:1.1}
+.kpi span{font-size:13px;opacity:.85}
+h2{font-size:22px;margin:36px 0 6px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 14px}
+.steps{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.row .n b{display:block}.row .n span{font-size:13px;color:var(--mute)}
+.bar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.bar i{display:block;height:26px;border-radius:3px;background:var(--soft);font-style:normal;font-size:12px;line-height:26px;text-align:center;color:var(--mute);white-space:nowrap;overflow:hidden}
+.bar i.on{background:var(--blue);color:#fff}
+.bar i.now{background:var(--red);color:#fff}
+.pct{font-size:22px;font-weight:700;text-align:end}
+.pct small{display:block;font-size:12px;font-weight:400;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:start;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:500;border-bottom:2px solid var(--ink)}
+td b{white-space:nowrap}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:500;white-space:nowrap}
+.t-done{background:var(--blue);color:#fff}.t-wait{background:var(--soft);color:var(--ink);border:1px solid var(--line)}.t-risk{background:var(--red);color:#fff}
+ul{margin:0;padding-inline-start:18px}
+.dec li{margin:0 0 8px}
+.dec b{color:var(--red)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.box{background:var(--soft);padding:16px 18px;border-radius:6px}
+.box h3{margin:0 0 8px;font-size:16px}
+footer{color:var(--mute);font-size:13px;padding:30px 0 40px}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:6px}.pct{text-align:start}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="w">
+<h1>2027 가격 인상 협의 — 2개사 발송 완료, 5개사 사용자 결정 대기</h1>
+<p>기준 2026-12-14 · 1차 공지 10/19(약 3~6%) → 10/28 확정 4~5% → 12/09 업체별 방침 변경</p>
+<div class="kpi">
+<div><b>2</b><span>발송 완료 (MOVI·G&amp;N)</span></div>
+<div><b>3</b><span>초안 저장·발송 대기 (SOREVAN·SOCIME·SANEVA)</span></div>
+<div><b>2</b><span>초안 없음 (WINBACK·LASERLUZ)</span></div>
+<div><b>1</b><span>바이어 재문의 (MOVI 이중 단가)</span></div>
+</div>
+</div></header>
+
+<main class="w">
+<h2>업체별 진행 단계</h2>
+<p class="sub">방침 확정 → 견적서 → 초안 → 발송 → 바이어 회신. 붉은 칸이 현재 멈춘 단계</p>
+<div class="steps" id="steps"></div>
+
+<h2>업체별 상세</h2>
+<p class="sub">PAYMENT TERMS 새 이미지·'.0' 정수 표시·행 높이 보정·MOQ 붉은 글씨 반영 완료</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>업체</th><th>인상률</th><th>바이어 반응</th><th>견적서·초안</th><th>남은 결정</th></tr></thead>
+<tbody id="tb"></tbody></table></div>
+
+<h2>사용자 결정 필요 사항</h2>
+<div class="cols">
+<div class="box"><h3>발송 전 확정</h3><ul class="dec" id="d1"></ul></div>
+<div class="box"><h3>방침·충돌 정리</h3><ul class="dec" id="d2"></ul></div>
+</div>
+
+<h2>공통 변경 이력 (12/10~12/14)</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>항목</th><th>내용</th><th>대상</th></tr></thead>
+<tbody id="hist"></tbody></table></div>
+
+<footer>2027 가격 인상 협의 진행 현황 · 기준 2026-12-14</footer>
+</main>
+
+<script>
+{
+const S=['방침','견적서','초안','발송','회신'];
+const V=[{"n": "MOVI", "c": "이탈리아", "p": "2%", "o": "원 4%", "st": 4, "now": 4, "fb": "11/27 이탈리아 0% + 기수주 텐더가 유지 요구 → 12/11 가격표 이중 단가 문의", "q": "2% 견적, <b>12/10 발송</b>. 문의 회신 초안 작성(미발송)", "r": "일부 부품 단가 기준 확인 · Quick Guide 버전 · 텐더가 유지 답", "tag": ["발송 완료", "t-done"]}, {"n": "G&N", "c": "영국", "p": "2%", "o": "원 4%", "st": 4, "now": -1, "fb": "11/14 출고 시점 기준 2026/2027 단가 합의 · 12/03 NHS 텐더 중 인상 불가 언급", "q": "2% 견적, <b>12/10 발송</b>", "r": "연말 발주분 단가 기준 충돌(출고 기준 vs 발주 기준) · 2% 재반발 가능성", "tag": ["발송 완료", "t-done"]}, {"n": "SOREVAN", "c": "스페인", "p": "2%", "o": "원 4%", "st": 2, "now": 3, "fb": "11/13 텐더가 유지 + 인상 3% 이하 요구 · 12/02 특별가 대비 인상분 수용 불가", "q": "2% 견적, MOQ 문구 붉은 글씨 적용. <b>첨부 12/14 재교체</b>(미발송)", "r": "텐더가 2% 적용 여부 · 포장 변경 연계 여부", "tag": ["발송 대기", "t-wait"]}, {"n": "SOCIME", "c": "포르투갈", "p": "2%", "o": "원 4%", "st": 2, "now": 3, "fb": "12/02 연간 구매 약정 시 0% 기대 → 검토 후 통보 약속", "q": "2% 견적, 연간 약정 연계 본문, 초안 저장", "r": "발송 지시만 남음 · UDI 별도 초안", "tag": ["발송 대기", "t-wait"]}, {"n": "SANEVA", "c": "프랑스", "p": "3%", "o": "원 4%", "st": 2, "now": 3, "fb": "11/04 MOQ·연간 약정으로 인상 면제 희망 · 12/07 신규 오더(2026가 기준 PI)", "q": "3% 견적(행 높이 보정본), <b>첨부 12/14 재교체</b>(미발송)", "r": "신규 오더 2026가 예외 조건(전액 선결제 vs 분할 허용) · MOQ 면제 문장 · 적용 기준 문구 · 포캐스트 회신 기한", "tag": ["결정 필요", "t-risk"]}, {"n": "WINBACK", "c": "프랑스", "p": "MOQ 연동", "o": "원 4%", "st": 1, "now": 2, "fb": "11/04 전 제품 가격표 요청 → 11/09 송부, 이후 이의 없음", "q": "4% 견적서 작성(행 높이 보정, MOQ 문구 붉은 글씨) · 가격 초안 없음", "r": "MOQ 할인안 vs 4% 일괄", "tag": ["결정 필요", "t-risk"]}, {"n": "LASERLUZ", "c": "스페인", "p": "MOQ 연동", "o": "원 5% 수용", "st": 1, "now": 2, "fb": "10/29 5% 인상 수용 → 인상 전 발주", "q": "4%·5% 견적서 2종, 검토용 PDF 작성", "r": "4% vs 5% · 결제조건 그림 일부 줄 유지 여부 · 머리글 색상 · 인쇄 설정", "tag": ["결정 필요", "t-risk"]}];
+document.getElementById('steps').innerHTML=V.map(v=>`<div class="row"><div class="n"><b>${v.n}</b><span>${v.c}</span></div><div class="bar">${S.map((s,i)=>`<i class="${i===v.now?'now':i<=v.st?'on':''}">${s}</i>`).join('')}</div><div class="pct">${v.p}<small>${v.o}</small></div></div>`).join('');
+document.getElementById('tb').innerHTML=V.map(v=>`<tr><td><b>${v.n}</b><br><span class="tag ${v.tag[1]}">${v.tag[0]}</span></td><td><b>${v.p}</b><br><small>${v.o}</small></td><td>${v.fb}</td><td>${v.q}</td><td>${v.r}</td></tr>`).join('');
+const D1=["<b>SOCIME</b> 가격 초안 발송 지시", "<b>SOREVAN</b> 텐더가·포장 연계 확정 후 발송", "<b>SANEVA</b> 신규 오더 예외 조건 · MOQ 면제 문장 · 포캐스트 기한", "<b>MOVI</b> 이중 단가 문의 회신 내용 확정"];
+const D2=["<b>LASERLUZ</b> 4% vs 5% · 견적서 서식 세부", "<b>WINBACK</b> MOQ 연동안 확정 또는 4% 일괄", "<b>G&amp;N</b> 연말 발주분 단가 기준(출고 vs 발주)", "<b>MOVI</b> 기수주 텐더가 유지 범위·기간"];
+document.getElementById('d1').innerHTML=D1.map(x=>`<li>${x}</li>`).join('');
+document.getElementById('d2').innerHTML=D2.map(x=>`<li>${x}</li>`).join('');
+const H=[["결제조건", "견적서 하단 결제조건 이미지 교체", "6개사"], ["소수점 표시", ".0으로 끝나는 값은 정수로 표시(값 변경 없음)", "7개사"], ["행 높이", "한 줄 행 높이 보정", "2개사"], ["MOQ 붉은 글씨", "견적서 내 MOQ 조건 문구를 붉은 글씨로 통일(12/14)", "7개사"], ["초안 첨부", "수정 견적서로 초안 첨부 재교체(12/11~12/14)", "3개 초안"]];
+document.getElementById('hist').innerHTML=H.map(h=>`<tr><td><b>${h[0]}</b></td><td>${h[1]}</td><td>${h[2]}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
